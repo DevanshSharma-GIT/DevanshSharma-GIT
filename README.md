@@ -1,70 +1,126 @@
-# Devansh Sharma
+<div align="center">
 
-Full-stack developer focused on AI engineering, automation, and mobile development. CSE (Cybersecurity) student at Ramaiah Institute of Technology, Bengaluru.
+# DEVANSH SHARMA
 
-I build production-oriented applications, AI agents, RAG pipelines, automation systems, and iOS apps. Mostly working with Python, TypeScript, Swift, and modern AI tooling.
+### Software Engineer · AI Engineering · Full-Stack Development
 
-[Portfolio](https://devanshportfolio-rho.vercel.app) · [LinkedIn](https://www.linkedin.com/in/devansh-sharma-9713a8292/) · [GitHub](https://github.com/DevanshSharma-GIT) · [Email](mailto:devansh.work6@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://devanshportfolio-rho.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devansh-sharma-9713a8292/)
+[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevanshSharma-GIT)
+[![Email](https://img.shields.io/badge/Email-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devansh.work6@gmail.com)
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=8B9BB4&center=true&vCenter=true&width=650&lines=Building+AI+systems+that+actually+work.;LLM+Agents+%7C+RAG+%7C+Automation;Full-Stack+%7C+iOS+%7C+Cybersecurity" />
+
+</div>
 
 ---
 
-### Now
+### `$ whoami`
 
-- Full-Stack Developer (AI Engineering & Automation) at CBIT Pte Ltd – Azzurro Hotels, Australia (Remote).
-- Building LLM agents, RAG pipelines, tool-calling workflows, and event-driven automation systems using Python, FastAPI, and React.
-- Integrating AI workflows with Cloudbeds, Goki, GHL, Whistle, WhatsApp, and Kwen.
-- Previously led iOS development at Atlas Medical Solutions, building a HIPAA-compliant AI medical scribe using Swift and SwiftUI.
-- Earlier experience at EMVOKE Technologies (Full-Stack) and Exide Energy Solutions (Information Security).
+Software Engineer – AI at **CBIT Pte Ltd, Singapore**, working remotely.
 
-### Selected Work
+I build AI-driven automation systems, LLM agents, RAG pipelines, and full-stack applications. My work spans backend engineering, AI integrations, event-driven systems, and mobile development.
 
-**DevYatra — AI-Powered Temple Crowd Management**
+Currently focused on making AI useful beyond the demo.
 
-AI-powered crowd management and multilingual guidance for pilgrimage sites. Real-time crowd detection, AI-based crowd prediction, multilingual RAG chatbot, voice translation, and IoT-based emergency alerts. Smart India Hackathon 2025 finalist.
+- **Education:** B.E. CSE (Cybersecurity), Ramaiah Institute of Technology
+- **Current:** AI Engineering & Automation
+- **Previously:** Atlas Medical Solutions · EMVOKE Technologies · Exide Energy
+- **Interests:** Applied AI, distributed systems, mobile engineering, cybersecurity
 
-`Next.js` `React` `TypeScript` `Flask` `YOLOv8` `OpenCV` `Pinecone` `Gemma API` `Sarvam AI`
+---
 
-**QuantRoute — LLM Quantization & Precision Evaluation**
+### `$ experience`
 
-Evaluated seven GGUF quantization levels of Qwen2.5-3B across 1,467 tasks and 600 safety prompts on an 8GB RTX 4060. Built a precision-routing pipeline and demonstrated that fixed Q5_K_M outperformed adaptive routing on the tested workload.
+| Role | Organization | Period |
+|---|---|---|
+| Software Engineer – AI | CBIT Pte Ltd, Singapore | Dec 2026 – Present |
+| Mobile Developer Intern | Atlas Medical Solutions | Oct 2025 – Dec 2026 |
+| Full-Stack Developer Intern | EMVOKE Technologies | May 2025 – Oct 2025 |
+| Information Security Intern | Exide Energy Solutions | Nov 2024 |
+
+---
+
+### `$ selected_projects`
+
+**01 / DevYatra**  
+*AI-Powered Temple Crowd Management · Smart India Hackathon 2025*
+
+Real-time crowd detection, AI-based crowd prediction, multilingual RAG chatbot, voice translation, and IoT-based emergency alerts for pilgrimage sites.
+
+`Next.js` `React` `Flask` `YOLOv8` `OpenCV` `Pinecone` `Gemma` `Sarvam AI`
+
+---
+
+**02 / QuantRoute**  
+*LLM Quantization & Precision Evaluation*
+
+Evaluated 7 GGUF quantization levels of Qwen2.5-3B across 1,467 tasks and 600 safety prompts. Built a precision-routing pipeline and benchmarked accuracy, inference trade-offs, and GPU usage.
 
 `Python` `Qwen2.5` `GGUF` `llama.cpp` `CUDA` `Docker` `Streamlit`
 
-**Retrace — Digital Forensics Workbench**
+---
 
-A local digital forensics workbench focused on evidence integrity, artifact analysis, cross-source correlation, MITRE ATT&CK mapping, and incident reporting.
+### `$ tech_stack`
 
-`Python` `SHA-256` `YARA` `PCAP`
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python)
+![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript)
+![Swift](https://img.shields.io/badge/Swift-181818?style=flat-square&logo=swift)
+![Java](https://img.shields.io/badge/Java-181818?style=flat-square&logo=openjdk)
+![C](https://img.shields.io/badge/C-181818?style=flat-square&logo=c)
+
+**AI / Backend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-181818?style=flat-square&logo=fastapi)
+![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-181818?style=flat-square&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-181818?style=flat-square&logo=nodedotjs)
+![LangChain](https://img.shields.io/badge/LangChain-181818?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-181818?style=flat-square)
+
+**Infrastructure / Data**
+
+![AWS](https://img.shields.io/badge/AWS-181818?style=flat-square&logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-181818?style=flat-square&logo=kubernetes)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=flat-square&logo=mongodb)
+![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git)
 
 ---
 
-### Stack
+### `$ github_stats`
 
-**Languages:** Python, TypeScript, JavaScript, Swift, Java, C, Kotlin, SQL
+<div align="center">
 
-**Web & Backend:** React, Next.js, Angular, Node.js, Express.js, FastAPI, Flask, Django, REST APIs, GraphQL
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DevanshSharma-GIT&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B9BB4&text_color=999999&icon_color=8B9BB4&include_all_commits=true" />
 
-**Mobile:** SwiftUI, UIKit, Combine, Core Data, AVFoundation, XCTest
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevanshSharma-GIT&layout=compact&hide_border=true&bg_color=00000000&title_color=8B9BB4&text_color=999999" />
 
-**AI / ML:** LLMs, RAG, AI Agents, LangChain, Pinecone, Vector Databases, YOLOv8, OpenCV, llama.cpp
+<img src="https://streak-stats.demolab.com?user=DevanshSharma-GIT&hide_border=true&background=00000000&ring=8B9BB4&fire=8B9BB4&currStreakLabel=8B9BB4&sideLabels=999999&dates=777777" />
 
-**Cloud & Infrastructure:** AWS, Azure, Docker, Kubernetes, CI/CD, Git
-
-**Databases:** PostgreSQL, MongoDB, MySQL, SQLite, Firebase
-
-**Security:** Cryptography, Network Security, Ethical Hacking, Penetration Testing, Vulnerability Scanning, Digital Forensics, Threat Intelligence
+</div>
 
 ---
 
-### Achievements & Leadership
+### `$ achievements`
 
-- Top 5 National Finalist — BGSCET Hackathon 2025.
-- Finalist — Smart India Hackathon 2025.
-- Top 3 — CBC Hackathon 2025.
-- French Exchange Ambassador, Poitiers (2019) — Led STEM workshops and raised $1,500+.
-- Directed 50+ student council events.
-- Admission and scholarship offers from 20+ international universities.
+- Top 5 National Finalist — BGSCET Hackathon 2025
+- Finalist — Smart India Hackathon 2025
+- Top 3 — CBC Hackathon 2025
+- French Exchange Ambassador — Poitiers, France
+- Led 50+ student council events
+- Admission / scholarship offers from 20+ international universities
 
 ---
 
-<sub>Building things that work beyond the demo.</sub>
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=DevanshSharma-GIT&style=flat-square&color=8B9BB4&label=PROFILE+VIEWS" />
+
+**Less talking. More building.**
+
+</div>
