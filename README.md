@@ -92,17 +92,7 @@ Evaluated 7 GGUF quantization levels of Qwen2.5-3B across 1,467 tasks and 600 sa
 
 ---
 
-### `$ github_stats`
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DevanshSharma-GIT&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B9BB4&text_color=999999&icon_color=8B9BB4&include_all_commits=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevanshSharma-GIT&layout=compact&hide_border=true&bg_color=00000000&title_color=8B9BB4&text_color=999999" />
-
-<img src="https://streak-stats.demolab.com?user=DevanshSharma-GIT&hide_border=true&background=00000000&ring=8B9BB4&fire=8B9BB4&currStreakLabel=8B9BB4&sideLabels=999999&dates=777777" />
-
-</div>
 
 ---
 
