@@ -1,116 +1,47 @@
 <div align="center">
 
-# DEVANSH SHARMA
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=210&section=header&text=DEVANSH%20SHARMA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20ENGINEERING%20%7C%20FULL%20STACK&descSize=13&descAlignY=58&animation=fadeIn" width="100%"/>
 
-### Software Engineer · AI Engineering · Full-Stack Development
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://devanshportfolio-rho.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devansh-sharma-9713a8292/)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevanshSharma-GIT)
-[![Email](https://img.shields.io/badge/Email-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devansh.work6@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Engineering+intelligent+systems.;Building+AI+agents+that+do+real+work.;From+LLMs+to+production+automation.;Less+talking.+More+shipping." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=8B9BB4&center=true&vCenter=true&width=650&lines=Building+AI+systems+that+actually+work.;LLM+Agents+%7C+RAG+%7C+Automation;Full-Stack+%7C+iOS+%7C+Cybersecurity" />
+<br/><br/>
 
-</div>
+<a href="https://devanshportfolio-rho.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://linkedin.com/in/devansh-sharma-9713a8292"><img src="https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/DevanshSharma-GIT"><img src="https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:devansh.work6@gmail.com"><img src="https://img.shields.io/badge/CONTACT-18181B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
----
+<br/><br/>
 
-### `$ whoami`
-
-Software Engineer – AI at **CBIT Pte Ltd, Singapore**, working remotely.
-
-I build AI-driven automation systems, LLM agents, RAG pipelines, and full-stack applications. My work spans backend engineering, AI integrations, event-driven systems, and mobile development.
-
-Currently focused on making AI useful beyond the demo.
-
-- **Education:** B.E. CSE (Cybersecurity), Ramaiah Institute of Technology
-- **Current:** AI Engineering & Automation
-- **Previously:** Atlas Medical Solutions · EMVOKE Technologies · Exide Energy
-- **Interests:** Applied AI, distributed systems, mobile engineering, cybersecurity
-
----
-
-### `$ experience`
-
-| Role | Organization | Period |
-|---|---|---|
-| Software Engineer – AI | CBIT Pte Ltd, Singapore | Dec 2026 – Present |
-| Mobile Developer Intern | Atlas Medical Solutions | Oct 2025 – Dec 2026 |
-| Full-Stack Developer Intern | EMVOKE Technologies | May 2025 – Oct 2025 |
-| Information Security Intern | Exide Energy Solutions | Nov 2024 |
-
----
-
-### `$ selected_projects`
-
-**01 / DevYatra**  
-*AI-Powered Temple Crowd Management · Smart India Hackathon 2025*
-
-Real-time crowd detection, AI-based crowd prediction, multilingual RAG chatbot, voice translation, and IoT-based emergency alerts for pilgrimage sites.
-
-`Next.js` `React` `Flask` `YOLOv8` `OpenCV` `Pinecone` `Gemma` `Sarvam AI`
-
----
-
-**02 / QuantRoute**  
-*LLM Quantization & Precision Evaluation*
-
-Evaluated 7 GGUF quantization levels of Qwen2.5-3B across 1,467 tasks and 600 safety prompts. Built a precision-routing pipeline and benchmarked accuracy, inference trade-offs, and GPU usage.
-
-`Python` `Qwen2.5` `GGUF` `llama.cpp` `CUDA` `Docker` `Streamlit`
-
----
-
-### `$ tech_stack`
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python)
-![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript)
-![Swift](https://img.shields.io/badge/Swift-181818?style=flat-square&logo=swift)
-![Java](https://img.shields.io/badge/Java-181818?style=flat-square&logo=openjdk)
-![C](https://img.shields.io/badge/C-181818?style=flat-square&logo=c)
-
-**AI / Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-181818?style=flat-square&logo=fastapi)
-![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-181818?style=flat-square&logo=nextdotjs)
-![Node.js](https://img.shields.io/badge/Node.js-181818?style=flat-square&logo=nodedotjs)
-![LangChain](https://img.shields.io/badge/LangChain-181818?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-181818?style=flat-square)
-
-**Infrastructure / Data**
-
-![AWS](https://img.shields.io/badge/AWS-181818?style=flat-square&logo=amazonaws)
-![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-181818?style=flat-square&logo=kubernetes)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=flat-square&logo=mongodb)
-![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git)
-
----
-
-
-
----
-
-### `$ achievements`
-
-- Top 5 National Finalist — BGSCET Hackathon 2025
-- Finalist — Smart India Hackathon 2025
-- Top 3 — CBC Hackathon 2025
-- French Exchange Ambassador — Poitiers, France
-- Led 50+ student council events
-- Admission / scholarship offers from 20+ international universities
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=DevanshSharma-GIT&style=flat-square&color=8B9BB4&label=PROFILE+VIEWS" />
-
-**Less talking. More building.**
+<img src="https://img.shields.io/badge/BASED_IN-BENGALURU%2C%20INDIA-18181B?style=flat-square"/>
+<img src="https://img.shields.io/badge/CURRENTLY-CBIT%20PTE%20LTD-18181B?style=flat-square"/>
+<img src="https://img.shields.io/badge/FOCUS-APPLIED%20AI-18181B?style=flat-square"/>
 
 </div>
+
+---
+
+## `01` / THE ENGINEER
+
+I'm Devansh. Software Engineer – AI at **CBIT Pte Ltd, Singapore**.
+
+I build production AI systems, autonomous agents, RAG pipelines, and full-stack applications. My work sits at the intersection of AI engineering and software infrastructure.
+
+Currently engineering systems that automate real hotel operations across multiple properties.
+
+```python
+class Devansh:
+    role = "Software Engineer – AI"
+    company = "CBIT Pte Ltd, Singapore"
+
+    focus = [
+        "AI Agents & LLMs",
+        "RAG & Tool Calling",
+        "Backend Engineering",
+        "Full-Stack Development",
+        "Workflow Automation"
+    ]
+
+    philosophy = "Build it. Ship it. Make it work."
